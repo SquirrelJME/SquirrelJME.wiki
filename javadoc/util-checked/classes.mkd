@@ -1,0 +1,4 @@
+# util-checked
+
+ * [net.multiphasicapps.checked.CheckedMap](net/multiphasicapps/checked/chec
+   kedmap.mkd)

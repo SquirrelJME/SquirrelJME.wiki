@@ -1,0 +1,18 @@
+# io-data
+
+ * [net.multiphasicapps.io.data.ByteArrayData](net/multiphasicapps/io/data/b
+   ytearraydata.mkd)
+ * [net.multiphasicapps.io.data.DataEndianess](net/multiphasicapps/io/data/d
+   ataendianess.mkd)
+ * [net.multiphasicapps.io.data.ExtendedDataInputStream](net/multiphasicapps
+   /io/data/extendeddatainputstream.mkd)
+ * [net.multiphasicapps.io.data.ExtendedDataOutputStream](net/multiphasicapp
+   s/io/data/extendeddataoutputstream.mkd)
+ * [net.multiphasicapps.io.data.GettableEndianess](net/multiphasicapps/io/da
+   ta/gettableendianess.mkd)
+ * [net.multiphasicapps.io.data.RandomAccessData](net/multiphasicapps/io/dat
+   a/randomaccessdata.mkd)
+ * [net.multiphasicapps.io.data.SettableEndianess](net/multiphasicapps/io/da
+   ta/settableendianess.mkd)
+ * [net.multiphasicapps.io.data.SizedStream](net/multiphasicapps/io/data/siz
+   edstream.mkd)

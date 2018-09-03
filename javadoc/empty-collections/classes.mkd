@@ -1,0 +1,10 @@
+# empty-collections
+
+ * [net.multiphasicapps.util.empty.EmptyIterator](net/multiphasicapps/util/e
+   mpty/emptyiterator.mkd)
+ * [net.multiphasicapps.util.empty.EmptyList](net/multiphasicapps/util/empty
+   /emptylist.mkd)
+ * [net.multiphasicapps.util.empty.EmptyMap](net/multiphasicapps/util/empty/
+   emptymap.mkd)
+ * [net.multiphasicapps.util.empty.EmptySet](net/multiphasicapps/util/empty/
+   emptyset.mkd)

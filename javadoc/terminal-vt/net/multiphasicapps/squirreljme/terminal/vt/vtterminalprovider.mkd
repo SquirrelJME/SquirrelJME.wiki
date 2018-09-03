@@ -1,0 +1,15 @@
+# net.multiphasicapps.squirreljme.terminal.vt.VTTerminalProvider
+## Description
+
+This is a provider for standard VT-family terminals.
+Note that this provide interface only outputs to {@link System.out} and
+does not handle terminal input.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../../cldc-compact/java/lang/object.mkd)
+
+ * Implements:
+   * [TerminalProvider](../../../../../../terminal/net/multiphasicapps/squir
+     reljme/terminal/terminalprovider.mkd)

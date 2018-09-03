@@ -1,0 +1,15 @@
+# net.multiphasicapps.squirreljme.bui.framebuffer.javase.JavaSEFramebufferPr
+# ovider
+## Description
+
+This is a provider that provides Java SE backed framebuffer that utilize
+Swing to provide a common user interface.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../../../cldc-compact/java/lang/object.m
+   kd)
+ * Implements:
+   * [FramebufferProvider](../../../../../../../bui-framebuffer/net/multipha
+     sicapps/squirreljme/bui/framebuffer/framebufferprovider.mkd)

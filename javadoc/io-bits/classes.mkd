@@ -1,0 +1,8 @@
+# io-bits
+
+ * [net.multiphasicapps.io.bits.BitCompactor](net/multiphasicapps/io/bits/bi
+   tcompactor.mkd)
+ * [net.multiphasicapps.io.bits.BitCompactor.Callback](net/multiphasicapps/i
+   o/bits/bitcompactor_0024callback.mkd)
+ * [net.multiphasicapps.io.bits.BitInputStream](net/multiphasicapps/io/bits/
+   bitinputstream.mkd)

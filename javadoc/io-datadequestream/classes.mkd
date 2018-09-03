@@ -1,0 +1,4 @@
+# io-datadequestream
+
+ * [net.multiphasicapps.io.datadequestream.ByteDequeOutputStream](net/multip
+   hasicapps/io/datadequestream/bytedequeoutputstream.mkd)

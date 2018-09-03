@@ -1,0 +1,6 @@
+# image-reader-xpm
+
+ * [net.multiphasicapps.imagereader.xpm.XPMImageReader](net/multiphasicapps/
+   imagereader/xpm/xpmimagereader.mkd)
+ * [net.multiphasicapps.imagereader.xpm.\_\_CharStripper\_\_](net/multiphasi
+   capps/imagereader/xpm/__charstripper__.mkd)

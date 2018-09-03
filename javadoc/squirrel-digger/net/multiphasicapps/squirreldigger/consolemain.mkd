@@ -1,0 +1,11 @@
+# net.multiphasicapps.squirreldigger.ConsoleMain
+## Description
+
+This is the main class for MIDlets which provides a graphical view via the
+console interface.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [MIDlet](../../../../meep-midlet/javax/microedition/midlet/mi
+   dlet.mkd)

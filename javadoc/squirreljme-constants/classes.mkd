@@ -1,0 +1,4 @@
+# squirreljme-constants
+
+ * [net.multiphasicapps.squirreljme.constants.PropertyConstants](net/multiph
+   asicapps/squirreljme/constants/propertyconstants.mkd)

@@ -1,0 +1,10 @@
+# net.multiphasicapps.squirreldigger.gui.lcdui.LCDCanvas
+## Description
+
+This is the canvas which is used to draw the actual game.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [GameCanvas](../../../../../../midp-lcdui/javax/microedition/
+   lcdui/game/gamecanvas.mkd)

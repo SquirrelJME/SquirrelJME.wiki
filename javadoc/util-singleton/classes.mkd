@@ -1,0 +1,10 @@
+# util-singleton
+
+ * [net.multiphasicapps.util.singleton.SingletonIterator](net/multiphasicapp
+   s/util/singleton/singletoniterator.mkd)
+ * [net.multiphasicapps.util.singleton.SingletonMap](net/multiphasicapps/uti
+   l/singleton/singletonmap.mkd)
+ * [net.multiphasicapps.util.singleton.SingletonMapEntry](net/multiphasicapp
+   s/util/singleton/singletonmapentry.mkd)
+ * [net.multiphasicapps.util.singleton.SingletonSet](net/multiphasicapps/uti
+   l/singleton/singletonset.mkd)

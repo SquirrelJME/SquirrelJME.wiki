@@ -1,0 +1,4 @@
+# sliding-window
+
+ * [net.multiphasicapps.io.slidingwindow.SlidingByteWindow](net/multiphasica
+   pps/io/slidingwindow/slidingbytewindow.mkd)

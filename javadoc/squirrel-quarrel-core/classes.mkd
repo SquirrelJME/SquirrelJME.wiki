@@ -1,0 +1,44 @@
+# squirrel-quarrel-core
+
+ * [net.multiphasicapps.squirrelquarrel.Dimension](net/multiphasicapps/squir
+   relquarrel/dimension.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Game](net/multiphasicapps/squirrelqu
+   arrel/game.mkd)
+ * [net.multiphasicapps.squirrelquarrel.GameRandom](net/multiphasicapps/squi
+   rrelquarrel/gamerandom.mkd)
+ * [net.multiphasicapps.squirrelquarrel.GameSpeed](net/multiphasicapps/squir
+   relquarrel/gamespeed.mkd)
+ * [net.multiphasicapps.squirrelquarrel.InitialSettings](net/multiphasicapps
+   /squirrelquarrel/initialsettings.mkd)
+ * [net.multiphasicapps.squirrelquarrel.InitialSettingsBuilder](net/multipha
+   sicapps/squirrelquarrel/initialsettingsbuilder.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Level](net/multiphasicapps/squirrelq
+   uarrel/level.mkd)
+ * [net.multiphasicapps.squirrelquarrel.MegaTile](net/multiphasicapps/squirr
+   elquarrel/megatile.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Player](net/multiphasicapps/squirrel
+   quarrel/player.mkd)
+ * [net.multiphasicapps.squirrelquarrel.PlayerColor](net/multiphasicapps/squ
+   irrelquarrel/playercolor.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Point](net/multiphasicapps/squirrelq
+   uarrel/point.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Rectangle](net/multiphasicapps/squir
+   relquarrel/rectangle.mkd)
+ * [net.multiphasicapps.squirrelquarrel.SpawnPlacementType](net/multiphasica
+   pps/squirrelquarrel/spawnplacementtype.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Species](net/multiphasicapps/squirre
+   lquarrel/species.mkd)
+ * [net.multiphasicapps.squirrelquarrel.TerrainType](net/multiphasicapps/squ
+   irrelquarrel/terraintype.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Unit](net/multiphasicapps/squirrelqu
+   arrel/unit.mkd)
+ * [net.multiphasicapps.squirrelquarrel.Unit.Pointer](net/multiphasicapps/sq
+   uirrelquarrel/unit_0024pointer.mkd)
+ * [net.multiphasicapps.squirrelquarrel.UnitDeletedException](net/multiphasi
+   capps/squirrelquarrel/unitdeletedexception.mkd)
+ * [net.multiphasicapps.squirrelquarrel.UnitInfo](net/multiphasicapps/squirr
+   elquarrel/unitinfo.mkd)
+ * [net.multiphasicapps.squirrelquarrel.UnitSize](net/multiphasicapps/squirr
+   elquarrel/unitsize.mkd)
+ * [net.multiphasicapps.squirrelquarrel.UnitType](net/multiphasicapps/squirr
+   elquarrel/unittype.mkd)

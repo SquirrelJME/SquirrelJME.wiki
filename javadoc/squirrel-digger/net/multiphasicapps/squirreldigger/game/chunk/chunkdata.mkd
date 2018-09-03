@@ -1,0 +1,10 @@
+# net.multiphasicapps.squirreldigger.game.chunk.ChunkData
+## Description
+
+This stores the data for the actual chunk. This is only cached to disk when
+the {@link Chunk} reference is garbage collected.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../../cldc-compact/java/lang/object.mkd)

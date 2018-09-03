@@ -1,0 +1,14 @@
+# net.multiphasicapps.squirreldigger.gui.GUI
+## Description
+
+This is the base class for GUI interfaces.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../cldc-compact/java/lang/object.mkd)
+ * Implements:
+   * [Runnable](../../../../../cldc-compact/java/lang/runnable.mkd)
+ * Superclass of:
+   * [LCDUIGUI](lcdui/lcduigui.mkd)
+   * [LUIGUI](lui/luigui.mkd)

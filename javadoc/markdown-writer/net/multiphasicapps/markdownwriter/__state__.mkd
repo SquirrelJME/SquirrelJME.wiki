@@ -1,0 +1,10 @@
+# net.multiphasicapps.markdownwriter.\_\_State\_\_
+
+# Description
+
+This is a structure which contains the current state of the markdown sty
+le.
+# Inheritance
+
+
+ * Superclass: [Object](../../../../cldc-compact/java/lang/object.mkd)

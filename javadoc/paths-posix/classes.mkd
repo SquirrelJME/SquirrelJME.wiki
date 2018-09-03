@@ -1,0 +1,6 @@
+# paths-posix
+
+ * [net.multiphasicapps.squirreljme.paths.posix.PosixPath](net/multiphasicap
+   ps/squirreljme/paths/posix/posixpath.mkd)
+ * [net.multiphasicapps.squirreljme.paths.posix.PosixPaths](net/multiphasica
+   pps/squirreljme/paths/posix/posixpaths.mkd)

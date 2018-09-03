@@ -1,0 +1,4 @@
+# adler32
+
+ * [net.multiphasicapps.io.adler32.Adler32Calculator](net/multiphasicapps/io
+   /adler32/adler32calculator.mkd)

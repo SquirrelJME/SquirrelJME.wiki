@@ -1,0 +1,124 @@
+# squirreljme-xjit
+
+ * [net.multiphasicapps.squirreljme.jit.Allocation](net/multiphasicapps/squi
+   rreljme/jit/allocation.mkd)
+ * [net.multiphasicapps.squirreljme.jit.AreaType](net/multiphasicapps/squirr
+   eljme/jit/areatype.mkd)
+ * [net.multiphasicapps.squirreljme.jit.BasicBlock](net/multiphasicapps/squi
+   rreljme/jit/basicblock.mkd)
+ * [net.multiphasicapps.squirreljme.jit.BasicBlockZone](net/multiphasicapps/
+   squirreljme/jit/basicblockzone.mkd)
+ * [net.multiphasicapps.squirreljme.jit.BasicVerificationTarget](net/multiph
+   asicapps/squirreljme/jit/basicverificationtarget.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ByteCode](net/multiphasicapps/squirr
+   eljme/jit/bytecode.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ByteCode.Instruction](net/multiphasi
+   capps/squirreljme/jit/bytecode_0024instruction.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ByteCode.\_\_Iterator\_\_](net/multi
+   phasicapps/squirreljme/jit/bytecode_0024__iterator__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Card](net/multiphasicapps/squirreljm
+   e/jit/card.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ClassVersion](net/multiphasicapps/sq
+   uirreljme/jit/classversion.mkd)
+ * [net.multiphasicapps.squirreljme.jit.CodeVariable](net/multiphasicapps/sq
+   uirreljme/jit/codevariable.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Deck](net/multiphasicapps/squirreljm
+   e/jit/deck.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Endian](net/multiphasicapps/squirrel
+   jme/jit/endian.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ExceptionHandler](net/multiphasicapp
+   s/squirreljme/jit/exceptionhandler.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ExceptionHandlerTable](net/multiphas
+   icapps/squirreljme/jit/exceptionhandlertable.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ExportedField](net/multiphasicapps/s
+   quirreljme/jit/exportedfield.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ExportedMember](net/multiphasicapps/
+   squirreljme/jit/exportedmember.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ExportedMethod](net/multiphasicapps/
+   squirreljme/jit/exportedmethod.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Face](net/multiphasicapps/squirreljm
+   e/jit/face.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ImmutableVariableState](net/multipha
+   sicapps/squirreljme/jit/immutablevariablestate.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ImmutableVariableState.ImmutableSlot
+](net/multiphasicapps/squirreljme/jit/immutablevariablestate_0024immutablesl
+   ot.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ImmutableVariableState.ImmutableTrea
+   d](net/multiphasicapps/squirreljme/jit/immutablevariablestate_0024immutab
+   letread.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JIT](net/multiphasicapps/squirreljme
+   /jit/jit.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JITConfig](net/multiphasicapps/squir
+   reljme/jit/jitconfig.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JITConfigSerializer](net/multiphasic
+   apps/squirreljme/jit/jitconfigserializer.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JITException](net/multiphasicapps/sq
+   uirreljme/jit/jitexception.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JavaType](net/multiphasicapps/squirr
+   eljme/jit/javatype.mkd)
+ * [net.multiphasicapps.squirreljme.jit.JumpTarget](net/multiphasicapps/squi
+   rreljme/jit/jumptarget.mkd)
+ * [net.multiphasicapps.squirreljme.jit.LinkTable](net/multiphasicapps/squir
+   reljme/jit/linktable.mkd)
+ * [net.multiphasicapps.squirreljme.jit.MutableVariableState](net/multiphasi
+   capps/squirreljme/jit/mutablevariablestate.mkd)
+ * [net.multiphasicapps.squirreljme.jit.MutableVariableState.MutableSlot](ne
+   t/multiphasicapps/squirreljme/jit/mutablevariablestate_0024mutableslot.mk
+   d)
+ * [net.multiphasicapps.squirreljme.jit.MutableVariableState.MutableTread](n
+   et/multiphasicapps/squirreljme/jit/mutablevariablestate_0024mutabletread.
+   mkd)
+ * [net.multiphasicapps.squirreljme.jit.NativeType](net/multiphasicapps/squi
+   rreljme/jit/nativetype.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Program](net/multiphasicapps/squirre
+   ljme/jit/program.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ProgramState](net/multiphasicapps/sq
+   uirreljme/jit/programstate.mkd)
+ * [net.multiphasicapps.squirreljme.jit.Register](net/multiphasicapps/squirr
+   eljme/jit/register.mkd)
+ * [net.multiphasicapps.squirreljme.jit.RegisterDictionary](net/multiphasica
+   pps/squirreljme/jit/registerdictionary.mkd)
+ * [net.multiphasicapps.squirreljme.jit.RegisterList](net/multiphasicapps/sq
+   uirreljme/jit/registerlist.mkd)
+ * [net.multiphasicapps.squirreljme.jit.RegisterList.\_\_Iterator\_\_](net/m
+   ultiphasicapps/squirreljme/jit/registerlist_0024__iterator__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.TypedAllocation](net/multiphasicapps
+   /squirreljme/jit/typedallocation.mkd)
+ * [net.multiphasicapps.squirreljme.jit.VariableState](net/multiphasicapps/s
+   quirreljme/jit/variablestate.mkd)
+ * [net.multiphasicapps.squirreljme.jit.VariableState.Slot](net/multiphasica
+   pps/squirreljme/jit/variablestate_0024slot.mkd)
+ * [net.multiphasicapps.squirreljme.jit.VariableState.Tread](net/multiphasic
+   apps/squirreljme/jit/variablestate_0024tread.mkd)
+ * [net.multiphasicapps.squirreljme.jit.ZoneKey](net/multiphasicapps/squirre
+   ljme/jit/zonekey.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_Code\_\_](net/multiphasicapps/sq
+   uirreljme/jit/__code__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_CountStream\_\_](net/multiphasic
+   apps/squirreljme/jit/__countstream__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_CountStream\_\_.\_\_Count\_\_](n
+   et/multiphasicapps/squirreljme/jit/__countstream___0024__count__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_FlagDecoder\_\_](net/multiphasic
+   apps/squirreljme/jit/__flagdecoder__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_KVPMap\_\_](net/multiphasicapps/
+   squirreljme/jit/__kvpmap__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_KVPMap\_\_.\_\_EntrySet\_\_](net
+   /multiphasicapps/squirreljme/jit/__kvpmap___0024__entryset__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_KVPMap\_\_.\_\_Entry\_\_](net/mu
+   ltiphasicapps/squirreljme/jit/__kvpmap___0024__entry__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_KVPMap\_\_.\_\_Iterator\_\_](net
+   /multiphasicapps/squirreljme/jit/__kvpmap___0024__iterator__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_Mnemonics\_\_](net/multiphasicap
+   ps/squirreljme/jit/__mnemonics__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_NameAndType\_\_](net/multiphasic
+   apps/squirreljme/jit/__nameandtype__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_OperandIndex\_\_](net/multiphasi
+   capps/squirreljme/jit/__operandindex__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_PoolEntry\_\_](net/multiphasicap
+   ps/squirreljme/jit/__poolentry__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_Pool\_\_](net/multiphasicapps/sq
+   uirreljme/jit/__pool__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_RegisterCounts\_\_](net/multipha
+   sicapps/squirreljme/jit/__registercounts__.mkd)
+ * [net.multiphasicapps.squirreljme.jit.\_\_StackMapParser\_\_](net/multipha
+   sicapps/squirreljme/jit/__stackmapparser__.mkd)

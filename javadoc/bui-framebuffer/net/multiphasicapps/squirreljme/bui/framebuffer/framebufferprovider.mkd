@@ -1,0 +1,11 @@
+# net.multiphasicapps.squirreljme.bui.framebuffer.FramebufferProvider
+## Description
+
+This interface provicess access to framebuffers.
+## Fields
+## Methods
+## Inheritance
+
+ * Implements:
+   * [BasicUIProvider](../../../../../../bui/net/multiphasicapps/squirreljme
+     /bui/basicuiprovider.mkd)

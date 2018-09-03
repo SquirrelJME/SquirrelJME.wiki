@@ -1,0 +1,11 @@
+# net.multiphasicapps.squirreljme.midp.lcdui.LCDUIDisplayProvider
+## Description
+
+This interface is used for lookup to LCDUI providers.
+## Fields
+## Methods
+## Inheritance
+
+ * Implements:
+   * [CommonDisplayProvider](../../../../../../common-lcdui-lui/net/multipha
+     sicapps/squirreljme/lcduilui/commondisplayprovider.mkd)

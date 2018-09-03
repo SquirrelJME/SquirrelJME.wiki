@@ -1,0 +1,8 @@
+# stream-processor
+
+ * [net.multiphasicapps.io.streamproc.StreamProcessor](net/multiphasicapps/i
+   o/streamproc/streamprocessor.mkd)
+ * [net.multiphasicapps.io.streamproc.StreamProcessorInputStream](net/multip
+   hasicapps/io/streamproc/streamprocessorinputstream.mkd)
+ * [net.multiphasicapps.io.streamproc.StreamProcessorOutputStream](net/multi
+   phasicapps/io/streamproc/streamprocessoroutputstream.mkd)

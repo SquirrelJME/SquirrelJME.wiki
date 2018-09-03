@@ -1,0 +1,4 @@
+# io-region
+
+ * [net.multiphasicapps.io.region.SizeLimitedInputStream](net/multiphasicapp
+   s/io/region/sizelimitedinputstream.mkd)

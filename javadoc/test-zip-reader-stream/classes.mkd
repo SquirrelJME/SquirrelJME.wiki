@@ -1,0 +1,4 @@
+# test-zip-reader-stream
+
+ * [net.multiphasicapps.tests.zip.streamreader.ZipReaderStreamTest](net/mult
+   iphasicapps/tests/zip/streamreader/zipreaderstreamtest.mkd)

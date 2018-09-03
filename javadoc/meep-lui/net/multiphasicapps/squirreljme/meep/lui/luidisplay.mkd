@@ -1,0 +1,11 @@
+# net.multiphasicapps.squirreljme.meep.lui.LUIDisplay
+## Description
+
+This is the base class for classes which implement drivers to line based
+interfaces.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [CommonDisplay](../../../../../../common-lcdui-lui/net/multip
+   hasicapps/squirreljme/lcduilui/commondisplay.mkd)

@@ -1,0 +1,10 @@
+# java-manifest
+
+ * [net.multiphasicapps.squirreljme.java.manifest.JavaManifest](net/multipha
+   sicapps/squirreljme/java/manifest/javamanifest.mkd)
+ * [net.multiphasicapps.squirreljme.java.manifest.JavaManifestAttributes](ne
+   t/multiphasicapps/squirreljme/java/manifest/javamanifestattributes.mkd)
+ * [net.multiphasicapps.squirreljme.java.manifest.JavaManifestException](net
+   /multiphasicapps/squirreljme/java/manifest/javamanifestexception.mkd)
+ * [net.multiphasicapps.squirreljme.java.manifest.JavaManifestKey](net/multi
+   phasicapps/squirreljme/java/manifest/javamanifestkey.mkd)

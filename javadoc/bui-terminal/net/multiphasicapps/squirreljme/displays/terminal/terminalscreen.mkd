@@ -1,0 +1,14 @@
+# net.multiphasicapps.squirreljme.displays.terminal.TerminalScreen
+## Description
+
+This represents a single terminal screen which is used to store information
+about what is displayed on the screen of the terminal.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../../cldc-compact/java/lang/object.mkd)
+
+ * Implements:
+   * [TerminalAttribute](terminalattribute.mkd)
+   * [TerminalColor](terminalcolor.mkd)

@@ -1,0 +1,6 @@
+# huffman-tree
+
+ * [net.multiphasicapps.util.huffmantree.BitSource](net/multiphasicapps/util
+   /huffmantree/bitsource.mkd)
+ * [net.multiphasicapps.util.huffmantree.HuffmanTreeInt](net/multiphasicapps
+   /util/huffmantree/huffmantreeint.mkd)

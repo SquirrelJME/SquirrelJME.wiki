@@ -1,0 +1,9 @@
+# net.multiphasicapps.markdownwriter.\_\_LevelType\_\_
+
+# Description
+
+Specifies the type of level that is used.
+# Inheritance
+
+
+ * Superclass: [Enum](../../../../cldc-compact/java/lang/enum.mkd)

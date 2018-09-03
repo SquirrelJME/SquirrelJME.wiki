@@ -1,0 +1,15 @@
+# net.multiphasicapps.squirreldigger.gui.lui.LUIController
+## Description
+
+This provides a controller which handles key inputs and provides actions
+that are used by the controller.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../../cldc-compact/java/lang/object.mkd)
+
+ * Implements:
+   * [KeyListener](../../../../../../meep-key/javax/microedition/key/keylist
+     ener.mkd)
+   * [Controller](../../game/player/controller.mkd)

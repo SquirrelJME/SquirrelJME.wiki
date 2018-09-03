@@ -1,0 +1,4 @@
+# basic-assets
+
+ * [net.multiphasicapps.squirreljme.basicassets.BasicAsset](net/multiphasica
+   pps/squirreljme/basicassets/basicasset.mkd)

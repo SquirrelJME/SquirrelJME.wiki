@@ -1,0 +1,16 @@
+# io-datapipe
+
+ * [net.multiphasicapps.io.datapipe.DataPipe](net/multiphasicapps/io/datapip
+   e/datapipe.mkd)
+ * [net.multiphasicapps.io.datapipe.DataPipe.\_\_Faucet\_\_](net/multiphasic
+   apps/io/datapipe/datapipe_0024__faucet__.mkd)
+ * [net.multiphasicapps.io.datapipe.DataPipe.\_\_Sink\_\_](net/multiphasicap
+   ps/io/datapipe/datapipe_0024__sink__.mkd)
+ * [net.multiphasicapps.io.datapipe.DataPipeInputStream](net/multiphasicapps
+   /io/datapipe/datapipeinputstream.mkd)
+ * [net.multiphasicapps.io.datapipe.PipeInputClosedException](net/multiphasi
+   capps/io/datapipe/pipeinputclosedexception.mkd)
+ * [net.multiphasicapps.io.datapipe.PipeProcessException](net/multiphasicapp
+   s/io/datapipe/pipeprocessexception.mkd)
+ * [net.multiphasicapps.io.datapipe.PipeStalledException](net/multiphasicapp
+   s/io/datapipe/pipestalledexception.mkd)

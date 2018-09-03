@@ -1,0 +1,12 @@
+# net.multiphasicapps.squirreldigger.game.FrameTimer
+## Description
+
+This class is used to run the main game loop which runs and then draws
+the game.
+## Fields
+## Methods
+## Inheritance
+
+ * Superclass: [Object](../../../../../cldc-compact/java/lang/object.mkd)
+ * Implements:
+   * [Runnable](../../../../../cldc-compact/java/lang/runnable.mkd)

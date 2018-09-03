@@ -1,0 +1,6 @@
+# inflate-compression
+
+ * [net.multiphasicapps.io.inflate.InflaterInputStream](net/multiphasicapps/
+   io/inflate/inflaterinputstream.mkd)
+ * [net.multiphasicapps.io.inflate.InflaterInputStream.\_\_BitSource\_\_](ne
+   t/multiphasicapps/io/inflate/inflaterinputstream_0024__bitsource__.mkd)
