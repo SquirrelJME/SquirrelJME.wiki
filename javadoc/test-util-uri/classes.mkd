@@ -1,4 +1,0 @@
-# test-util-uri
-
- * [net.multiphasicapps.tests.util.uri.URITests](net/multiphasicapps/tests/u
-   til/uri/uritests.mkd)

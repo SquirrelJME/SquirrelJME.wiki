@@ -1,4 +1,0 @@
-# util-futurebuffer
-
- * [net.multiphasicapps.util.futurebuffer.FutureBuffer](net/multiphasicapps/
-   util/futurebuffer/futurebuffer.mkd)

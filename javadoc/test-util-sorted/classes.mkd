@@ -1,6 +1,0 @@
-# test-util-sorted
-
- * [net.multiphasicapps.tests.util.sorted.SortedTreeMapTests](net/multiphasi
-   capps/tests/util/sorted/sortedtreemaptests.mkd)
- * [net.multiphasicapps.tests.util.sorted.SortedTreeSetTests](net/multiphasi
-   capps/tests/util/sorted/sortedtreesettests.mkd)

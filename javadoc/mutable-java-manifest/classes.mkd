@@ -1,8 +1,0 @@
-# mutable-java-manifest
-
- * [net.multiphasicapps.squirreljme.java.manifest.mutable.MutableJavaManifes
-   t](net/multiphasicapps/squirreljme/java/manifest/mutable/mutablejavamanif
-   est.mkd)
- * [net.multiphasicapps.squirreljme.java.manifest.mutable.MutableJavaManifes
-   tAttributes](net/multiphasicapps/squirreljme/java/manifest/mutable/mutabl
-   ejavamanifestattributes.mkd)

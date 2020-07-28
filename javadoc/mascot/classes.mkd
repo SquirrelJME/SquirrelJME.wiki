@@ -1,6 +1,0 @@
-# mascot
-
- * [net.multiphasicapps.squirreljme.mascot.DataEncoding](net/multiphasicapps
-   /squirreljme/mascot/dataencoding.mkd)
- * [net.multiphasicapps.squirreljme.mascot.MascotResources](net/multiphasica
-   pps/squirreljme/mascot/mascotresources.mkd)

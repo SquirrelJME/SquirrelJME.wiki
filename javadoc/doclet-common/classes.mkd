@@ -1,6 +1,0 @@
-# doclet-common
-
- * [net.multiphasicapps.doclet.CommondocClass](net/multiphasicapps/doclet/co
-   mmondocclass.mkd)
- * [net.multiphasicapps.doclet.CommondocMain](net/multiphasicapps/doclet/com
-   mondocmain.mkd)

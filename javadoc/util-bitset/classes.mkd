@@ -1,6 +1,0 @@
-# util-bitset
-
- * [net.multiphasicapps.util.boolset.BooleanSet](net/multiphasicapps/util/bo
-   olset/booleanset.mkd)
- * [net.multiphasicapps.util.boolset.FixedSizeBooleanSet](net/multiphasicapp
-   s/util/boolset/fixedsizebooleanset.mkd)

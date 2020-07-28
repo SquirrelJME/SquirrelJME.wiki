@@ -1,7 +1,0 @@
-# dio-modem
-
- * [jdk.dio.modem.ModemSignalEvent](jdk/dio/modem/modemsignalevent.mkd)
- * [jdk.dio.modem.ModemSignalListener](jdk/dio/modem/modemsignallistener.mkd
-)
- * [jdk.dio.modem.ModemSignalsControl](jdk/dio/modem/modemsignalscontrol.mkd
-)

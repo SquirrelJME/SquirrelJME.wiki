@@ -1,8 +1,0 @@
-# java-compiler-base
-
- * [net.multiphasicapps.javac.base.Compiler](net/multiphasicapps/javac/base/
-   compiler.mkd)
- * [net.multiphasicapps.javac.base.CompilerInput](net/multiphasicapps/javac/
-   base/compilerinput.mkd)
- * [net.multiphasicapps.javac.base.CompilerOutput](net/multiphasicapps/javac
-   /base/compileroutput.mkd)

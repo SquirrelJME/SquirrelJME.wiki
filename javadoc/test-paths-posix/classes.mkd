@@ -1,4 +1,0 @@
-# test-paths-posix
-
- * [net.multiphasicapps.tests.squirreljme.paths.posix.POSIXPathTests](net/mu
-   ltiphasicapps/tests/squirreljme/paths/posix/posixpathtests.mkd)

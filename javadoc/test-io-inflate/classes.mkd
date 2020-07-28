@@ -1,4 +1,0 @@
-# test-io-inflate
-
- * [net.multiphasicapps.tests.io.inflate.TestInflater](net/multiphasicapps/t
-   ests/io/inflate/testinflater.mkd)

@@ -1,4 +1,0 @@
-# data-deque-buffer
-
- * [net.multiphasicapps.util.datadeque.ByteDeque](net/multiphasicapps/util/d
-   atadeque/bytedeque.mkd)

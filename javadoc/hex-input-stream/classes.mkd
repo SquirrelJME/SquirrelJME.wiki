@@ -1,4 +1,0 @@
-# hex-input-stream
-
- * [net.multiphasicapps.io.hex.HexInputStream](net/multiphasicapps/io/hex/he
-   xinputstream.mkd)

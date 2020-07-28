@@ -1,6 +1,0 @@
-# crc32
-
- * [net.multiphasicapps.io.crc32.CRC32Calculator](net/multiphasicapps/io/crc
-   32/crc32calculator.mkd)
- * [net.multiphasicapps.io.crc32.\_\_CRC32Table\_\_](net/multiphasicapps/io/
-   crc32/__crc32table__.mkd)

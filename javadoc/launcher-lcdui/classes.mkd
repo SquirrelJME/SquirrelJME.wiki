@@ -1,4 +1,0 @@
-# launcher-lcdui
-
- * [net.multiphasicapps.squirreljme.launcher.lcdui.MidletMain](net/multiphas
-   icapps/squirreljme/launcher/lcdui/midletmain.mkd)

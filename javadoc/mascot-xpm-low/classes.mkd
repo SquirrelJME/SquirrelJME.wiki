@@ -1,4 +1,0 @@
-# mascot-xpm-low
-
- * [net.multiphasicapps.squirreljme.mascot.xpm.low.XPMMascotResources](net/m
-   ultiphasicapps/squirreljme/mascot/xpm/low/xpmmascotresources.mkd)

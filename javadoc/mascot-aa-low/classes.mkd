@@ -1,4 +1,0 @@
-# mascot-aa-low
-
- * [net.multiphasicapps.squirreljme.mascot.aa.low.AAMascotResources](net/mul
-   tiphasicapps/squirreljme/mascot/aa/low/aamascotresources.mkd)

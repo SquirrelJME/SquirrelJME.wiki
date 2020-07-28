@@ -1,8 +1,0 @@
-# squirreljme-soft-math
-
- * [net.multiphasicapps.squirreljme.softmath.SoftDouble](net/multiphasicapps
-   /squirreljme/softmath/softdouble.mkd)
- * [net.multiphasicapps.squirreljme.softmath.SoftFloat](net/multiphasicapps/
-   squirreljme/softmath/softfloat.mkd)
- * [net.multiphasicapps.squirreljme.unsafe.SoftInteger](net/multiphasicapps/
-   squirreljme/unsafe/softinteger.mkd)

@@ -1,1 +1,0 @@
-# squirreljme-launcher-base

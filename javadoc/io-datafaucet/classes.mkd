@@ -1,8 +1,0 @@
-# io-datafaucet
-
- * [net.multiphasicapps.io.datafaucet.CompleteFaucetException](net/multiphas
-   icapps/io/datafaucet/completefaucetexception.mkd)
- * [net.multiphasicapps.io.datafaucet.DataFaucet](net/multiphasicapps/io/dat
-   afaucet/datafaucet.mkd)
- * [net.multiphasicapps.io.datafaucet.FaucetProcessException](net/multiphasi
-   capps/io/datafaucet/faucetprocessexception.mkd)

@@ -1,8 +1,0 @@
-# paths
-
- * [net.multiphasicapps.squirreljme.paths.InvalidNativePathException](net/mu
-   ltiphasicapps/squirreljme/paths/invalidnativepathexception.mkd)
- * [net.multiphasicapps.squirreljme.paths.NativePath](net/multiphasicapps/sq
-   uirreljme/paths/nativepath.mkd)
- * [net.multiphasicapps.squirreljme.paths.NativePaths](net/multiphasicapps/s
-   quirreljme/paths/nativepaths.mkd)

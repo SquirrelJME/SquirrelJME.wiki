@@ -1,4 +1,0 @@
-# util-boxed
-
- * [net.multiphasicapps.util.boxed.BoxedIntegerList](net/multiphasicapps/uti
-   l/boxed/boxedintegerlist.mkd)

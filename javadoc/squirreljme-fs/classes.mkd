@@ -1,4 +1,0 @@
-# squirreljme-fs
-
- * [net.multiphasicapps.squirreljme.fs.NativeFileSystem](net/multiphasicapps
-   /squirreljme/fs/nativefilesystem.mkd)

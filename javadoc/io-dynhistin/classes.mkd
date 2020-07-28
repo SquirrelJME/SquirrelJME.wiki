@@ -1,4 +1,0 @@
-# io-dynhistin
-
- * [net.multiphasicapps.io.dynhistin.DynamicHistoryInputStream](net/multipha
-   sicapps/io/dynhistin/dynamichistoryinputstream.mkd)

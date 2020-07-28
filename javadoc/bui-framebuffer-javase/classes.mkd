@@ -1,8 +1,0 @@
-# bui-framebuffer-javase
-
- * [net.multiphasicapps.squirreljme.bui.framebuffer.javase.JavaSEFramebuffer
-](net/multiphasicapps/squirreljme/bui/framebuffer/javase/javaseframebuffer.m
-   kd)
- * [net.multiphasicapps.squirreljme.bui.framebuffer.javase.JavaSEFramebuffer
-   Provider](net/multiphasicapps/squirreljme/bui/framebuffer/javase/javasefr
-   amebufferprovider.mkd)

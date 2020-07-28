@@ -1,8 +1,0 @@
-# io-cpp
-
- * [net.multiphasicapps.io.cpp.CMacro](net/multiphasicapps/io/cpp/cmacro.mkd
-)
- * [net.multiphasicapps.io.cpp.CMacros](net/multiphasicapps/io/cpp/cmacros.m
-   kd)
- * [net.multiphasicapps.io.cpp.CPreprocessor](net/multiphasicapps/io/cpp/cpr
-   eprocessor.mkd)

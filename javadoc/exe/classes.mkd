@@ -1,6 +1,0 @@
-# exe
-
- * [net.multiphasicapps.squirreljme.exe.ExecutableOutput](net/multiphasicapp
-   s/squirreljme/exe/executableoutput.mkd)
- * [net.multiphasicapps.squirreljme.exe.ExecutableOutputFactory](net/multiph
-   asicapps/squirreljme/exe/executableoutputfactory.mkd)

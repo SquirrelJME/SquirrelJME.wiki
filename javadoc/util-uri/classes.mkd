@@ -1,7 +1,0 @@
-# util-uri
-
- * [net.multiphasicapps.util.uri.URI](net/multiphasicapps/util/uri/uri.mkd)
- * [net.multiphasicapps.util.uri.URISyntaxException](net/multiphasicapps/uti
-   l/uri/urisyntaxexception.mkd)
- * [net.multiphasicapps.util.uri.\_\_URIChars\_\_](net/multiphasicapps/util/
-   uri/__urichars__.mkd)

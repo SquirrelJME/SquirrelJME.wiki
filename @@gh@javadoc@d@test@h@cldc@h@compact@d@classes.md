@@ -1,1 +1,0 @@
-# test-cldc-compact

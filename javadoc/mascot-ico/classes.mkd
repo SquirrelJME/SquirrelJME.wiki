@@ -1,4 +1,0 @@
-# mascot-ico
-
- * [net.multiphasicapps.squirreljme.mascot.ico.IconMascotResources](net/mult
-   iphasicapps/squirreljme/mascot/ico/iconmascotresources.mkd)

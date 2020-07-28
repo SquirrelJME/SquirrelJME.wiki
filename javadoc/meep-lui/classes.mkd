@@ -1,9 +1,0 @@
-# meep-lui
-
- * [javax.microedition.lui.Display](javax/microedition/lui/display.mkd)
- * [javax.microedition.lui.DisplayCapability](javax/microedition/lui/display
-   capability.mkd)
- * [javax.microedition.lui.DisplayColor](javax/microedition/lui/displaycolor
-   .mkd)
- * [javax.microedition.lui.DisplayListener](javax/microedition/lui/displayli
-   stener.mkd)
